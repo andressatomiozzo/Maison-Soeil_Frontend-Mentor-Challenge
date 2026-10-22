@@ -1,11 +1,7 @@
-import React from 'react'
+import React from "react";
 
 const App = () => {
-  return (
-    <div>
-      React
-    </div>
-  )
-}
+  return <div className="eee">React</div>;
+};
 
-export default App
+export default App;
