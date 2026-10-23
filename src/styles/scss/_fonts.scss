@@ -1,0 +1,8 @@
+@use "variables" as *;
+@use "functions";
+
+@each $key, $value in $font-sizes {
+  .fs-#{$key} {
+    font-size: functions.px-to-rem($value);
+  }
+}
