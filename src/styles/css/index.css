@@ -1,3 +1,7 @@
+.text-color-neutral-900 {
+  color: hsl(33, 15%, 15%);
+}
+
 .fs-10 {
   font-size: 0.625rem;
 }
