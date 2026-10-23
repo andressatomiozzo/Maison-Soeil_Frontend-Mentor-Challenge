@@ -6,10 +6,14 @@
   box-sizing: border-box;
 }
 
-.text-color-neutral-900 {
-  color: hsl(33, 15%, 15%);
+ul {
+  list-style: none;
 }
 
-.fs-10 {
-  font-size: 0.625rem;
+a {
+  text-decoration: none;
+}
+
+.text-color-neutral-400 {
+  color: hsl(36, 22%, 86%);
 }
