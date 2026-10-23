@@ -1,0 +1,6 @@
+@use "sass:math";
+
+@function pxXrem ($pxValue) {
+  $remValue: math.div($pxValue, 1rem)
+  return $remValue
+}
