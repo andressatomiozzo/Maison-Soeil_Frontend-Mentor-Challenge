@@ -1,15 +1,11 @@
 import React from "react";
 import "./styles/css/index.css"
+import Header from "./components/Header/Header";
 
 const App = () => {
   return (
-    <div className="">
-      <h1>oi</h1>
-      <ul>
-        <li>oi</li>
-        <a href="#">link</a>
-      </ul>
-      <p className="text-color-neutral-400">React</p>
+    <div>
+      <Header/>
     </div>
   );
 };
