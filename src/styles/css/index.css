@@ -20,6 +20,19 @@ a {
   text-decoration: none;
 }
 
+#root {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+@media (min-width: 40rem) {
+  #root {
+    grid-template-columns: 16.25rem 1fr;
+  }
+}
+
 .gap-1 {
   gap: 0.5rem;
 }
@@ -70,6 +83,10 @@ a {
   background-color: #ffffff;
 }
 
+.bg-hover-color-neutral-0:hover {
+  background-color: #ffffff;
+}
+
 .bg-color-sun-200 {
   background-color: #ffde7a;
 }
@@ -92,13 +109,6 @@ a {
 
 .fs-title-32 {
   font-size: 32px;
-}
-
-.container {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 1rem;
 }
 
 .containerFlex {
@@ -183,6 +193,10 @@ a {
 
 .p-3 {
   padding: 1rem;
+}
+
+.pt-0 {
+  padding-top: 0;
 }
 
 .pt-2 {

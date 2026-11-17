@@ -25,3 +25,15 @@ a {
 img {
   max-width: 100%;
 }
+
+#root {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  @media (min-width: 40rem) {
+    grid-template-columns: 16.25rem 1fr;
+  }
+}

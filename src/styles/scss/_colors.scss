@@ -12,4 +12,9 @@
   .bg-#{$key} {
     background-color: $val;
   }
+  .bg-hover-#{$key} {
+    &:hover {
+      background-color: $val;
+    }
+  }
 }

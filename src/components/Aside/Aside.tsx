@@ -12,7 +12,7 @@ const Aside = () => {
   const [menuBtn, setMenuBtn] = React.useState<boolean>(true);
 
   return (
-    <aside className={`position-rel container p-3 column ${!media40rem && "h-100vh"}`}>
+    <aside className={`position-rel p-3 column ${!media40rem && "h-100vh"}`}>
       {media40rem && <Logo setMenuBtn={setMenuBtn} menuBtn={menuBtn} className="containerFlex border-b pb-1" />}
 
       {media40rem && menuBtn && (

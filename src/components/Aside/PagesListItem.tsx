@@ -12,7 +12,7 @@ type IPagesListItem = React.ComponentProps<"li"> & {
 const PagesListItem = ({ icon: Icon, title, path, active, notification, ...props }: IPagesListItem) => {
   return (
     <li
-      className={`${active ? "bg-color-neutral-0 text-color-neutral-900" : "text-color-neutral-800"} br-md`}
+      className={`${active ? "bg-color-neutral-0 text-color-neutral-900" : "text-color-neutral-800"} bg-hover-color-neutral-0 br-md`}
       {...props}
     >
       <Link to={path} className={`row justify-flex-start gap-1 p-2 fs-14`}>
