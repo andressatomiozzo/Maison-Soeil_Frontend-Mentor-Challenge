@@ -12,10 +12,10 @@ $utilities: (
         // Aqui dentro vai o valor, ex: p-2 = $base-padding * 2
         "0": 0,
         "1": $base-padding,
-        "2": $base-padding * 2,
-        "3": $base-padding * 4,
-        "4": $base-padding * 6,
-        "5": $base-padding * 8
+        "2": $base-padding * 1.5,
+        "3": $base-padding * 2,
+        "4": $base-padding * 2.5,
+        "5": $base-padding * 3
       )
     ),
   "padding-left": (
@@ -65,16 +65,16 @@ $utilities: (
 
   // ========================================== margin =====================================
   "margin": (
-    "prefix": "m",
-    "values": (
-      "0": 0,
-      "1": $base-margin,
-      "2": $base-margin * 2,
-      "3": $base-margin * 4,
-      "4": $base-margin * 6,
-      "5": $base-margin * 8,
+      "prefix": "m",
+      "values": (
+        "0": 0,
+        "1": $base-margin,
+        "2": $base-margin * 2,
+        "3": $base-margin * 4,
+        "4": $base-margin * 6,
+        "5": $base-margin * 8,
+      ),
     ),
-  ),
   "margin-left": (
     "prefix": "ml",
     "values": (
@@ -122,20 +122,21 @@ $utilities: (
 
   // ========================================== others =====================================
   "opacity": (
-    "prefix": "o",
-    "values": (
-      "10": 0.1,
-      "20": 0.2,
-      "30": 0.3,
-      "40": 0.4,
-      "50": 0.5,
-      "60": 0.6,
-      "70": 0.7,
-      "80": 0.8,
-      "90": 0.9,
-      "100": 1,
+      "prefix": "o",
+      "values": (
+        "10": 0.1,
+        "20": 0.2,
+        "30": 0.3,
+        "40": 0.4,
+        "50": 0.5,
+        "60": 0.6,
+        "70": 0.7,
+        "80": 0.8,
+        "90": 0.9,
+        "100": 1,
+      ),
     ),
-  ),
+
   "border-radius": (
     "prefix": "br",
     "values": (
@@ -159,9 +160,61 @@ $utilities: (
       "i-b": inline-block,
     ),
   ),
-);
 
-// @debug math.floor(math.div($base-border-radius, 3.3));
+  // ============================================== BORDER ================================
+  "border": (
+      "prefix": "border",
+      "values": (
+        "default": 1px solid #e3ddd3,
+      ),
+    ),
+  "border-left": (
+    "prefix": "bl",
+    "values": (
+      "default": 1px solid #e3ddd3,
+    ),
+  ),
+  "border-right": (
+    "prefix": "br",
+    "values": (
+      "default": 1px solid #e3ddd3,
+    ),
+  ),
+  "border-top": (
+    "prefix": "bt",
+    "values": (
+      "default": 1px solid #e3ddd3,
+    ),
+  ),
+  "border-bottom": (
+    "prefix": "bb",
+    "values": (
+      "default": 1px solid #e3ddd3,
+    ),
+  ),
+
+  // ============================================== WIDTH E HEIGHT ================================
+  "aspect-ratio": (
+      "prefix": "square",
+      "values": (
+        "default": 1 / 1,
+      ),
+    ),
+  "width": (
+    "prefix": "w",
+    "values": (
+      "100": 100%,
+      "1": 1rem,
+    ),
+  ),
+  "height": (
+    "prefix": "h",
+    "values": (
+      "100": 100%,
+      "1": 1rem,
+    ),
+  )
+);
 
 // ===============  generate utility classes =====================
 @each $property, $map in $utilities {

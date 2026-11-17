@@ -10,14 +10,18 @@ const paths = {
 
 gulp.task("build-css", function () {
   return gulp
-    .src(paths.scss) 
-    .pipe(sass().on("error", sass.logError)) 
+    .src(paths.scss)
+    .pipe(sass().on("error", sass.logError))
     .pipe(
       purgecss({
-        content: [paths.react],
+        content: paths.react,
 
         defaultExtractor: (content) => {
           return content.match(/[\w-/:]+(?<!:)/g) || [];
+        },
+        
+        safelist: {
+          standard: ["html", "body", "*", ":root", "#root"],
         },
       }),
     )

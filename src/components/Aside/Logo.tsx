@@ -9,12 +9,13 @@ import CloseIcon from "../../assets/images/icon-close.svg?react";
 type ILogo = {
   menuBtn: boolean;
   setMenuBtn: React.Dispatch<React.SetStateAction<boolean>>;
+  className?: string;
 };
 
-const Logo = ({ setMenuBtn, menuBtn }: ILogo) => {
+const Logo = ({ setMenuBtn, menuBtn, className }: ILogo) => {
   const media40rem = useMedia("(max-width: 40rem)");
   return (
-    <div>
+    <div className={className}>
       <Link to="/">
         <LogoIcon aria-label="Logo" />
       </Link>
