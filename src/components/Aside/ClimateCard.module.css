@@ -1,0 +1,14 @@
+.climateCard {
+  position: relative;
+  overflow: hidden;
+}
+
+.climateCard::after {
+  content: "";
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  top: -30px;
+  right: -10px;
+  background-image: url("../../assets/images/icon-weather.svg");
+}

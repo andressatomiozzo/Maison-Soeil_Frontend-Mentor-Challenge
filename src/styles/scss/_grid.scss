@@ -9,22 +9,6 @@ $grid-gaps: (
 );
 $layout-values: flex-start, flex-end, center, space-between, space-around;
 
-.row {
-  display: flex;
-  align-items: center;
-}
-
-.row-break {
-  display: flex;
-  align-items: center;
-  flex-flow: row wrap; // Caso fique muito pequeno, quebre em duas linhas
-}
-
-.flex-1{
-  flex: 1;
-}
-
-
 @each $key, $val in $grid-gaps {
   .gap-#{$key} {
     gap: $val;
@@ -35,4 +19,24 @@ $layout-values: flex-start, flex-end, center, space-between, space-around;
   .justify-#{$val} {
     justify-content: $val;
   }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.row-break {
+  display: flex;
+  align-items: center;
+  flex-flow: row wrap;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-1 {
+  flex: 1;
 }

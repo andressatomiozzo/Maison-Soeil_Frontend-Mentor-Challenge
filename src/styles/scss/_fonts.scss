@@ -6,3 +6,17 @@
     font-size: functions.px-to-rem($value);
   }
 }
+
+@each $key, $value in $font-sizes-title {
+  .fs-title-#{$key} {
+    font-size: $value;
+  }
+}
+
+$weight-values: 100, 200, 300, 400, 500, 600, 700, 800, 900;
+
+@each $val in $weight-values {
+  .weight-#{$val} {
+    font-weight: $val;
+  }
+}

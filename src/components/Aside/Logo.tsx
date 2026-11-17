@@ -20,12 +20,14 @@ const Logo = ({ setMenuBtn, menuBtn, className }: ILogo) => {
         <LogoIcon aria-label="Logo" />
       </Link>
 
-      {media40rem &&
-        (menuBtn ? (
-          <CloseIcon aria-label="Close menu" onClick={() => setMenuBtn(false)} />
-        ) : (
-          <MenuIcon aria-label="Open menu" onClick={() => setMenuBtn(true)} />
-        ))}
+      <button className="w-2 h-2 p-05 cursor border br-xs bg-color-neutral-100">
+        {media40rem &&
+          (menuBtn ? (
+            <CloseIcon aria-label="Close menu" onClick={() => setMenuBtn(false)} />
+          ) : (
+            <MenuIcon aria-label="Open menu" onClick={() => setMenuBtn(true)}/>
+          ))}
+      </button>
     </div>
   );
 };
