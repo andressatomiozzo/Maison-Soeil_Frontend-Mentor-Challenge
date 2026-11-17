@@ -19,7 +19,9 @@ const PagesListItem = ({ icon: Icon, title, path, active, notification, ...props
         <Icon />
         <span className="flex-1">{title}</span>
         {notification && (
-          <span className="w-1 h-1 row justify-center br-full bg-color-terracotta-600 text-color-neutral-50 fs-10">1</span>
+          <span className="w-1 h-1 row justify-center br-full bg-color-terracotta-600 text-color-neutral-50 fs-10">
+            1
+          </span>
         )}
       </Link>
     </li>
