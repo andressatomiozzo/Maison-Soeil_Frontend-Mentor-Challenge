@@ -1,4 +1,6 @@
 import React from "react";
+import Button from "../../components/ui/Button";
+import useMedia from "../../hooks/useMedia";
 
 const content = {
   status: "confirmed",
@@ -36,10 +38,26 @@ const content = {
 };
 
 const YourStay = () => {
+  const media40rem = useMedia("(max-width: 40rem)");
+  const media55rem = useMedia("(max-width: 55rem)");
+
   return (
-    <main className="p-3 pt-0">
-      <div>
-        <span>Booking &middot; </span>
+    <main className={`p-3 ${media40rem && "pt-0"}`}>
+      <div className={`${!media55rem && "containerFlex"}`}>
+        <div >
+          <span className="text-detail-md">Booking &middot; {content.status}</span>
+          <h1 className="text-highlight-xl pt-1">
+            Bienvenue, <span className="text-color-terracotta-500 fstyle-italic">{content.guestName}.</span>
+          </h1>
+        </div>
+        <div className={`pt-2 ${media55rem ? "containerGrid" : "display-f justify-flex-end"} gap-2`}>
+          <Button className="bg-color-neutral-100 border text-color-neutral-900 weight-600 bg-hover-color-neutral-200 cursor">
+            Print receipt
+          </Button>
+          <Button className="bg-color-neutral-900 border-none text-color-neutral-400 weight-600 text-hover-color-neutral-100 cursor">
+            Add to calendar
+          </Button>
+        </div>
       </div>
     </main>
   );

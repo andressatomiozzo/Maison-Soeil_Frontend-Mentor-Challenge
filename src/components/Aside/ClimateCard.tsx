@@ -12,7 +12,7 @@ const pageContent = {
 const ClimateCard = () => {
   return (
     <div className={`column gap-1 p-2 mb-2 br-lg bg-color-sun-200 ${styles.climateCard}`}>
-      <span className="text-detail text-color-neutral-700">Today in {pageContent.city}</span>
+      <span className="text-detail-xs text-color-neutral-700">Today in {pageContent.city}</span>
       <span className="text-highlight fs-title-32">{pageContent.temperature}º</span>
       <span className="fs-12 text-color-neutral-700">
         {pageContent.code} &middot; {pageContent.description}

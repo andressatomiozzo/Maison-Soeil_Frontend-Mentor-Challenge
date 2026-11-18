@@ -1,6 +1,12 @@
 @use "variables" as *;
 @use "functions";
 
+@each $key, $value in $font-families {
+  .ff-#{$key} {
+    font-family: $value;
+  }
+}
+
 @each $key, $value in $font-sizes {
   .fs-#{$key} {
     font-size: functions.px-to-rem($value);
@@ -18,5 +24,13 @@ $weight-values: 100, 200, 300, 400, 500, 600, 700, 800, 900;
 @each $val in $weight-values {
   .weight-#{$val} {
     font-weight: $val;
+  }
+}
+
+$font-style: italic, normal, oblique;
+
+@each $val in $font-style {
+  .fstyle-#{$val} {
+    font-style: $val;
   }
 }

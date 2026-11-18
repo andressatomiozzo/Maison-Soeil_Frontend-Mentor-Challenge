@@ -1,0 +1,55 @@
+@use "sass:math";
+@use "variables" as *;
+
+@mixin text-detail($size, $spacing, $color) {
+  font-size: $size;
+  letter-spacing: $spacing;
+  color: $color;
+  text-transform: uppercase;
+  font-family: $font-detail;
+}
+
+.text-detail-xs {
+  @include text-detail(0.625rem, 0.1em, $color-neutral-600);
+}
+
+.text-detail-sm {
+  @include text-detail(0.687rem, 0.3em, $color-neutral-100);
+}
+
+.text-detail-md {
+  @include text-detail(0.75rem, 0.17em, $color-neutral-600);
+}
+
+.text-detail-lg {
+  @include text-detail(0.875rem, 0.14em, $color-terracotta-600);
+}
+
+// ================ TITLE ===================
+
+@mixin text-highlight($size, $color) {
+  font-family: $font-title;
+  font-size: $size;
+  color: $color;
+  font-weight: 400;
+}
+
+.text-highlight-xs {
+  @include text-highlight(20px, $color-neutral-900);
+}
+
+.text-highlight-sm {
+  @include text-highlight(22px, $color-terracotta-600);
+}
+
+.text-highlight-md {
+  @include text-highlight(24px, $color-neutral-900);
+}
+
+.text-highlight-lg {
+  @include text-highlight(32px, $color-neutral-900);
+}
+
+.text-highlight-xl {
+  @include text-highlight(40px, $color-neutral-800);
+}

@@ -23,14 +23,14 @@ $color-rose-500: #bf4a71;
 
 $colors: (
   "color-neutral-900": $color-neutral-900,
-  "color-neutral-800": $color-neutral-800 ,
-  "color-neutral-700": $color-neutral-700 ,
-  "color-neutral-600": $color-neutral-600 ,
-  "color-neutral-400": $color-neutral-400 ,
-  "color-neutral-200": $color-neutral-200 ,
-  "color-neutral-100": $color-neutral-100 ,
-  "color-neutral-50": $color-neutral-50 ,
-  "color-neutral-0": $color-neutral-0 ,
+  "color-neutral-800": $color-neutral-800,
+  "color-neutral-700": $color-neutral-700,
+  "color-neutral-600": $color-neutral-600,
+  "color-neutral-400": $color-neutral-400,
+  "color-neutral-200": $color-neutral-200,
+  "color-neutral-100": $color-neutral-100,
+  "color-neutral-50": $color-neutral-50,
+  "color-neutral-0": $color-neutral-0,
   "color-sun-500": $color-sun-500,
   "color-sun-300": $color-sun-300,
   "color-sun-200": $color-sun-200,
@@ -55,6 +55,12 @@ $base-margin: 0.5rem;
 $font-title: "Fraunces", serif;
 $font-parag: "DM Sans", sans-serif;
 $font-detail: "DM Mono", monospace;
+
+$font-families: (
+  "font-title": $font-title,
+  "font-parag": $font-parag,
+  "font-detail": $font-detail,
+);
 
 // font sizes
 $font-sizes: (

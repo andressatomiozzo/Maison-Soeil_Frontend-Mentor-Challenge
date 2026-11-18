@@ -147,7 +147,7 @@ $box: (
       "sm": math.div($base-border-radius, 2.5), //8
       "md": math.div($base-border-radius, 2), //10
       "lg": math.floor(math.div($base-border-radius, 1.4)), //14
-      "xl": $base-border-radius,
+      "xl": $base-border-radius, //20
       "full": 50%,
     ),
   ),

@@ -6,6 +6,11 @@
   justify-content: space-between;
 }
 
+.containerGrid{
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+}
+
 .menu40rem{
   position: absolute;
   top: 0px;
