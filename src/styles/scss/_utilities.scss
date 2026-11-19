@@ -66,6 +66,7 @@ $utilities: (
     "prefix": "border-b",
     "values": (
       "default": 1px solid $color-neutral-400,
+      "solid-dark": 1px solid $color-neutral-600,
       "dotted": 1px dotted $color-neutral-400,
     ),
   ),

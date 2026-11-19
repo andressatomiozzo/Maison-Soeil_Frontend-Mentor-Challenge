@@ -34,3 +34,21 @@ $font-style: italic, normal, oblique;
     font-style: $val;
   }
 }
+
+// ======================== TEXT =====================
+
+$font-case-format: capitalize, none, lowercase, uppercase;
+
+@each $val in $font-case-format {
+  .t-transform-#{$val} {
+    text-transform: $val;
+  }
+}
+
+$text-align-values: left, right, center;
+
+@each $val in $text-align-values {
+  .talign-#{$val} {
+    text-align: $val;
+  }
+}

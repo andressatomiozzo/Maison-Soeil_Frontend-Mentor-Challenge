@@ -41,6 +41,10 @@ a {
   gap: 1rem;
 }
 
+.gap-3 {
+  gap: 1.5rem;
+}
+
 .justify-flex-start {
   justify-content: flex-start;
 }
@@ -53,8 +57,16 @@ a {
   justify-content: center;
 }
 
+.justify-space-between {
+  justify-content: space-between;
+}
+
 .align-flex-end {
   align-items: flex-end;
+}
+
+.align-center {
+  align-items: center;
 }
 
 .gtc-2 {
@@ -171,6 +183,14 @@ a {
   font-style: italic;
 }
 
+.t-transform-capitalize {
+  text-transform: capitalize;
+}
+
+.talign-right {
+  text-align: right;
+}
+
 .containerFlex {
   display: flex;
   align-items: center;
@@ -230,6 +250,14 @@ a {
 
 .border-b {
   border-bottom: 1px solid #e3ddd3;
+}
+
+.border-b-solid-dark {
+  border-bottom: 1px solid #7a6a57;
+}
+
+.border-b-dotted {
+  border-bottom: 1px dotted #e3ddd3;
 }
 
 .cursor {
@@ -312,8 +340,20 @@ a {
   padding-bottom: 1rem;
 }
 
+.m-auto {
+  margin: auto;
+}
+
+.ml-auto {
+  margin-left: auto;
+}
+
 .mt-4 {
   margin-top: 3rem;
+}
+
+.mb-1 {
+  margin-bottom: 0.5rem;
 }
 
 .mb-2 {
@@ -367,6 +407,18 @@ a {
 .text-highlight-xs {
   font-family: "Fraunces", serif;
   font-size: 20px;
+  font-weight: 400;
+}
+
+.text-highlight-md {
+  font-family: "Fraunces", serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.text-highlight-lg {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
   font-weight: 400;
 }
 

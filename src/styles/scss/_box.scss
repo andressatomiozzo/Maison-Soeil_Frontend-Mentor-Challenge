@@ -5,13 +5,13 @@
 $box: (
   // ========================================== width e height =====================================
   "width": (
-    "prefix": "w",
-    "values": (
-      "100": 100%,
-      "1": 1rem,
-      "2": 2rem,
+      "prefix": "w",
+      "values": (
+        "100": 100%,
+        "1": 1rem,
+        "2": 2rem,
+      ),
     ),
-  ),
   "height": (
     "prefix": "h",
     "values": (
@@ -32,7 +32,7 @@ $box: (
         "2": $base-padding * 1.5,
         "3": $base-padding * 2,
         "4": $base-padding * 2.5,
-        "5": $base-padding * 3
+        "5": $base-padding * 3,
       ),
     ),
   "padding-left": (
@@ -90,6 +90,7 @@ $box: (
         "3": $base-margin * 4,
         "4": $base-margin * 6,
         "5": $base-margin * 8,
+        "auto": auto,
       ),
     ),
   "margin-left": (
@@ -101,6 +102,7 @@ $box: (
       "3": $base-margin * 4,
       "4": $base-margin * 6,
       "5": $base-margin * 8,
+      "auto": auto,
     ),
   ),
   "margin-right": (
@@ -112,6 +114,7 @@ $box: (
       "3": $base-margin * 4,
       "4": $base-margin * 6,
       "5": $base-margin * 8,
+      "auto": auto,
     ),
   ),
   "margin-top": (
@@ -123,6 +126,7 @@ $box: (
       "3": $base-margin * 4,
       "4": $base-margin * 6,
       "5": $base-margin * 8,
+      "auto": auto,
     ),
   ),
   "margin-bottom": (
@@ -134,23 +138,30 @@ $box: (
       "3": $base-margin * 4,
       "4": $base-margin * 6,
       "5": $base-margin * 8,
+      "auto": auto,
     ),
   ),
 
   // =========================================== others ===================================================
   "border-radius": (
-    "prefix": "br",
-    "values": (
-      "default": math.div($base-border-radius, 2.5), //8
-      "none": 0,
-      "xs": math.floor(math.div($base-border-radius, 3.3)), //6
-      "sm": math.div($base-border-radius, 2.5), //8
-      "md": math.div($base-border-radius, 2), //10
-      "lg": math.floor(math.div($base-border-radius, 1.4)), //14
-      "xl": $base-border-radius, //20
-      "full": 50%,
-    ),
-  ),
+      "prefix": "br",
+      "values": (
+        "default": math.div($base-border-radius, 2.5),
+        //8
+        "none": 0,
+        "xs": math.floor(math.div($base-border-radius, 3.3)),
+        //6
+        "sm": math.div($base-border-radius, 2.5),
+        //8
+        "md": math.div($base-border-radius, 2),
+        //10
+        "lg": math.floor(math.div($base-border-radius, 1.4)),
+        //14
+        "xl": $base-border-radius,
+        //20
+        "full": 50%,
+      ),
+    )
 );
 
 // ===============  generate utility classes =====================

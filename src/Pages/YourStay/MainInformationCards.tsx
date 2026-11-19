@@ -86,52 +86,52 @@ const MainInformationCards = () => {
       </div>
 
       <div className={styles.mainCard2}>
-        <div className="containerFlex">
+        <div className="containerFlex mb-1">
           <h2 className="column weight-400">
             <span className="text-detail-sm column">Receipt</span>
-            <span className="text-highlight-xs text-color-neutral-900">Your stay</span>
+            <span className="text-highlight-xs text-color-neutral-900 pt-1">Your stay</span>
           </h2>
           <div className="text-detail-sm column align-flex-end">
             <span>Nº {content.receipt.number[0]}</span>
             <span>{content.receipt.number[1]}</span>
           </div>
         </div>
-        <div>
-          <div>
-            <h3>Check in</h3>
-            <span>{checkIn?.dayMonth}</span>
-            <span>{checkIn?.dayWeekHour}</span>
+        <div className="containerFlex pt-2 pb-2 border-b-dotted border-t-dotted">
+          <div className="column align-center gap-1 m-auto">
+            <h3 className="text-detail-sm weight-400">Check in</h3>
+            <span className="text-highlight-lg text-color-neutral-900">{checkIn?.dayMonth}</span>
+            <span className="fs-12 t-transform-capitalize">{checkIn?.dayWeekHour}</span>
           </div>
-          <div>
-            <h3>Check out</h3>
-            <span>{checkOut?.dayMonth}</span>
-            <span>{checkOut?.dayWeekHour}</span>
+          <div className="column align-center gap-1 m-auto">
+            <h3 className="text-detail-sm weight-400">Check out</h3>
+            <span className="text-highlight-lg text-color-neutral-900">{checkOut?.dayMonth}</span>
+            <span className="fs-12 t-transform-capitalize">{checkOut?.dayWeekHour}</span>
           </div>
         </div>
-        <ul>
-          <li>
+        <ul className="pt-2 pb-2 column gap-1 border-b-solid-dark flex-1">
+          <li className="containerFlex text-color-neutral-800 fs-14">
             <span>
               Room &middot; {content.host.room} &times; {content.receipt.nights} nights
             </span>
             <span>{roomPrice}</span>
           </li>
-          <li>
+          <li className="containerFlex text-color-neutral-800 fs-14">
             <span>Breakfast &times; {content.receipt.guests} guests</span>
             <span>{breakfastPrice}</span>
           </li>
-          <li>
+          <li className="containerFlex fs-14">
             <span>Tourist tax</span>
             <span>{touristTax}</span>
           </li>
         </ul>
-        <div>
-          <h2>Total paid</h2>
-          <span>{totalPaid}</span>
-          <span>
+        <div className="pt-2 display-g gtc-2 justify-space-between gap-3">
+          <h2 className="text-detail-md weight-400">Total paid</h2>
+          <span className="text-highlight-md talign-right text-color-neutral-900">{totalPaid}</span>
+          <span className="text-detail-sm">
             {content.receipt.paymentStatus} &middot; {content.receipt.paymentType[0]} &middot;
             {" " + content.receipt.paymentType[1]}
           </span>
-          <BarCode aria-label="barcode" />
+          <BarCode aria-label="barcode" className="ml-auto" />
         </div>
       </div>
     </section>
