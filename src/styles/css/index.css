@@ -53,6 +53,14 @@ a {
   justify-content: center;
 }
 
+.align-flex-end {
+  align-items: flex-end;
+}
+
+.gtc-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .row {
   display: flex;
   align-items: center;
@@ -111,8 +119,16 @@ a {
   background-color: #ffffff;
 }
 
+.text-color-sun-300 {
+  color: #f5d88a;
+}
+
 .bg-color-sun-200 {
   background-color: #ffde7a;
+}
+
+.text-color-sun-50 {
+  color: #fff4db;
 }
 
 .bg-color-terracotta-600 {
@@ -141,6 +157,10 @@ a {
 
 .fs-title-32 {
   font-size: 32px;
+}
+
+.weight-400 {
+  font-weight: 400;
 }
 
 .weight-600 {
@@ -184,6 +204,10 @@ a {
   display: flex;
 }
 
+.display-g {
+  display: grid;
+}
+
 .display-i-b {
   display: inline-block;
 }
@@ -198,6 +222,10 @@ a {
 
 .border-t-dotted {
   border-top: 1px dotted #e3ddd3;
+}
+
+.border-t-dashed-sun-color {
+  border-top: 1px dashed #e0793e;
 }
 
 .border-b {
@@ -272,12 +300,20 @@ a {
   padding-top: 1rem;
 }
 
+.pt-4 {
+  padding-top: 3rem;
+}
+
 .pb-1 {
   padding-bottom: 0.5rem;
 }
 
 .pb-2 {
   padding-bottom: 1rem;
+}
+
+.mt-4 {
+  margin-top: 3rem;
 }
 
 .mb-2 {
@@ -304,10 +340,18 @@ a {
   border-radius: 50%;
 }
 
-.text-detail-xs {
+.text-detail-sm {
   font-size: 0.625rem;
   letter-spacing: 0.1em;
   color: #7a6a57;
+  text-transform: uppercase;
+  font-family: "DM Mono", monospace;
+}
+
+.text-detail-sm-sun {
+  font-size: 0.687rem;
+  letter-spacing: 0.1em;
+  color: #fff4db;
   text-transform: uppercase;
   font-family: "DM Mono", monospace;
 }
@@ -320,9 +364,14 @@ a {
   font-family: "DM Mono", monospace;
 }
 
+.text-highlight-xs {
+  font-family: "Fraunces", serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
 .text-highlight-xl {
   font-family: "Fraunces", serif;
   font-size: 40px;
-  color: #3e3428;
   font-weight: 400;
 }

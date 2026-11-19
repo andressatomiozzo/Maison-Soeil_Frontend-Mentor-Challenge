@@ -1,0 +1,35 @@
+@use "../../styles/scss/variables" as *;
+
+.mainCard1,
+.mainCard2 {
+  max-width: 26.25rem;
+  height: 26.25rem;
+  border-radius: $base-border-radius;
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.212);
+}
+
+.mainCard1 {
+  background: linear-gradient(225deg, $color-terracotta-400 0%, $color-terracotta-600 50%, $color-terracotta-700 100%);
+  color: $color-sun-50;
+  gap: 0.5rem;
+  position: relative;
+  transform: rotate(2deg);
+}
+
+.mainCard1::after {
+  content: "";
+  position: absolute;
+  width: 49px;
+  height: 49px;
+  top: 40px;
+  right: 20px;
+  background-image: url("../../assets/images/icon-sun.svg");
+}
+
+.mainCard2{
+  transform: rotate(-2deg);
+  margin-top: 20px;
+}

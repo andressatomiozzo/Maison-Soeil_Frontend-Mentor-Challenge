@@ -25,6 +25,7 @@ $utilities: (
       "n": none,
       "b": block,
       "f": flex,
+      "g": grid,
       "i": inline,
       "i-b": inline-block,
     ),
@@ -58,6 +59,7 @@ $utilities: (
     "values": (
       "default": 1px solid $color-neutral-400,
       "dotted": 1px dotted $color-neutral-400,
+      "dashed-sun-color": 1px dashed $color-terracotta-400,
     ),
   ),
   "border-bottom": (

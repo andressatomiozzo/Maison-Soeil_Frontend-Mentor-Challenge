@@ -9,12 +9,12 @@
   font-family: $font-detail;
 }
 
-.text-detail-xs {
+.text-detail-sm {
   @include text-detail(0.625rem, 0.1em, $color-neutral-600);
 }
 
-.text-detail-sm {
-  @include text-detail(0.687rem, 0.3em, $color-neutral-100);
+.text-detail-sm-sun {
+  @include text-detail(0.687rem, 0.1em, $color-sun-50);
 }
 
 .text-detail-md {
@@ -27,29 +27,28 @@
 
 // ================ TITLE ===================
 
-@mixin text-highlight($size, $color) {
+@mixin text-highlight($size) {
   font-family: $font-title;
   font-size: $size;
-  color: $color;
   font-weight: 400;
 }
 
 .text-highlight-xs {
-  @include text-highlight(20px, $color-neutral-900);
+  @include text-highlight(20px);
 }
 
 .text-highlight-sm {
-  @include text-highlight(22px, $color-terracotta-600);
+  @include text-highlight(22px);
 }
 
 .text-highlight-md {
-  @include text-highlight(24px, $color-neutral-900);
+  @include text-highlight(24px);
 }
 
 .text-highlight-lg {
-  @include text-highlight(32px, $color-neutral-900);
+  @include text-highlight(32px);
 }
 
 .text-highlight-xl {
-  @include text-highlight(40px, $color-neutral-800);
+  @include text-highlight(40px);
 }

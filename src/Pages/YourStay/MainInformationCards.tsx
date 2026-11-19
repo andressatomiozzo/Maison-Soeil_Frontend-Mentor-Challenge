@@ -1,5 +1,7 @@
 import BarCode from "../../assets/images/icon-barcode.svg?react";
 
+import styles from "./MoreInformationCards.module.scss";
+
 const content = {
   status: "confirmed",
   guestName: "Lucia",
@@ -72,25 +74,27 @@ const MainInformationCards = () => {
   const totalPaid = formatCurrency(content.receipt.totalPaid);
 
   return (
-    <section>
-      <div>
-        <h2>Welcome card</h2>
-        <h3>
-          A note from your host, <span>{content.host.name}.</span>
+    <section className="mt-4">
+      <div className={styles.mainCard1}>
+        <h2 className="text-detail-sm-sun weight-400 border-t-dashed-sun-color pt-2">Welcome card</h2>
+        <h3 className="text-highlight-xs text-color-sun-300 fstyle-italic column pt-4">
+          A note from your host, <span className="text-highlight-xl text-color-sun-50">{content.host.name}.</span>
         </h3>
-        <p>{content.host.note}</p>
-        <h3>Room</h3>
-        <span>{content.host.room}</span>
+        <p className="fs-14 flex-1 pt-1">{content.host.note}</p>
+        <h3 className="text-detail-sm-sun weight-400">Room</h3>
+        <span className="text-highlight-xs">{content.host.room}</span>
       </div>
 
-      <div>
-        <div>
-          <h2>Receipt</h2>
-          <div>
+      <div className={styles.mainCard2}>
+        <div className="containerFlex">
+          <h2 className="column weight-400">
+            <span className="text-detail-sm column">Receipt</span>
+            <span className="text-highlight-xs text-color-neutral-900">Your stay</span>
+          </h2>
+          <div className="text-detail-sm column align-flex-end">
             <span>Nº {content.receipt.number[0]}</span>
             <span>{content.receipt.number[1]}</span>
           </div>
-          <span>Your stay</span>
         </div>
         <div>
           <div>

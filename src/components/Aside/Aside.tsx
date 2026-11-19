@@ -9,7 +9,7 @@ import Footer from "./Footer";
 
 const Aside = () => {
   const media40rem = useMedia("(max-width: 40rem)");
-  const [menuBtn, setMenuBtn] = React.useState<boolean>(true);
+  const [menuBtn, setMenuBtn] = React.useState<boolean>(false);
 
   return (
     <aside className={`position-rel p-3 column ${!media40rem && "h-100vh"}`}>
