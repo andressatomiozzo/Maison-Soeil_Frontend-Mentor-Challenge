@@ -1,6 +1,7 @@
 import BarCode from "../../assets/images/icon-barcode.svg?react";
+import useMedia from "../../hooks/useMedia";
 
-import styles from "./MoreInformationCards.module.scss";
+import styles from "./MainInformationCards.module.scss";
 
 const content = {
   status: "confirmed",
@@ -73,8 +74,11 @@ const MainInformationCards = () => {
   const touristTax = formatCurrency(content.receipt.touristTaxTotal);
   const totalPaid = formatCurrency(content.receipt.totalPaid);
 
+  const media1100px = useMedia("(min-width: 1100px)")
+
   return (
-    <section className="mt-4">
+    <section className={`${styles.wrapper}`}>
+      {/* Welcome card */}
       <div className={styles.mainCard1}>
         <h2 className="text-detail-sm-sun weight-400 border-t-dashed-sun-color pt-2">Welcome card</h2>
         <h3 className="text-highlight-xs text-color-sun-300 fstyle-italic column pt-4">
@@ -85,6 +89,7 @@ const MainInformationCards = () => {
         <span className="text-highlight-xs">{content.host.room}</span>
       </div>
 
+      {/* Receipt card */}
       <div className={styles.mainCard2}>
         <div className="containerFlex mb-1">
           <h2 className="column weight-400">
@@ -134,6 +139,7 @@ const MainInformationCards = () => {
           <BarCode aria-label="barcode" className="ml-auto" />
         </div>
       </div>
+      {media1100px && <span className={`text-detail-sm ${styles.hoverText}`}>Hover to fan</span>}
     </section>
   );
 };

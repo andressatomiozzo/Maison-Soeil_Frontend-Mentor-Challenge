@@ -1,0 +1,130 @@
+@use "../../styles/scss/variables" as *;
+
+.wrapper {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainCard1,
+.mainCard2 {
+  max-width: 26.25rem;
+  width: 100%;
+  margin: 0 auto;
+  height: 26.25rem;
+  border-radius: $base-border-radius;
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.212);
+}
+
+.mainCard1 {
+  background: linear-gradient(225deg, $color-terracotta-400 0%, $color-terracotta-600 50%, $color-terracotta-700 100%);
+  color: $color-sun-50;
+  gap: 0.5rem;
+  position: relative;
+  transform: rotate(2deg);
+}
+
+.mainCard1::after {
+  content: "";
+  position: absolute;
+  width: 49px;
+  height: 49px;
+  top: 40px;
+  right: 20px;
+  background-image: url("../../assets/images/icon-sun.svg");
+}
+
+.mainCard2 {
+  transform: rotate(-2deg);
+  margin-top: 20px;
+  background-color: $color-neutral-100;
+}
+
+.hoverText {
+  position: relative;
+  grid-column: 1 / -1;
+  width: fit-content;
+  margin: 1.5rem auto 0px auto;
+}
+
+.hoverText::before,
+.hoverText::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  top: calc(50% - 4px);
+  background-image: url("../../assets/images/icon-sparkle.svg");
+}
+
+.hoverText::before{ 
+  left: -20px;
+}
+
+.hoverText::after{ 
+  right: -20px;
+}
+
+@media (min-width: 950px) {
+  .wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    transition: gap 0.8s ease;
+    position: relative;
+  }
+
+  .mainCard1 {
+    transform: rotate(4deg);
+
+    z-index: 1;
+    transition: transform 0.8s ease;
+  }
+
+  .mainCard2 {
+    grid-area: 1/1;
+    transform: rotate(-4deg);
+
+    margin-top: 0px;
+    transition: transform 0.8s ease;
+  }
+}
+
+@media (min-width: 1100px) {
+  .wrapper {
+    gap: 0rem;
+  }
+
+  .wrapper::after {
+    content: "";
+    position: absolute;
+    width: 164px;
+    height: 164px;
+    top: calc(50% - 82px);
+    left: calc(50% - 82px);
+    background-image: url("../../assets/images/illustration-sun.svg");
+    z-index: -1;
+  }
+
+  .mainCard1 {
+    margin-left: -5px;
+  }
+
+  .mainCard2 {
+    margin-right: -5px;
+  }
+
+  .wrapper:hover {
+    gap: 0rem 10rem;
+
+    .mainCard1 {
+      transform: rotate(-4deg);
+    }
+    .mainCard2 {
+      transform: rotate(4deg);
+    }
+  }
+}

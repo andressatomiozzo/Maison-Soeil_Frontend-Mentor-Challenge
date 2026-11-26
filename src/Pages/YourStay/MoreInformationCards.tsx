@@ -1,5 +1,7 @@
 import React from 'react'
 
+import styles from "./MoreInformationCards.module.scss"
+
 const content = {
   status: "confirmed",
   guestName: "Lucia",
