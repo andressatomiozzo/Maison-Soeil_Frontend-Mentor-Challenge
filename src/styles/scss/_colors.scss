@@ -17,4 +17,8 @@
       background-color: $val;
     }
   }
+
+  .fill-#{$key} * {
+    fill: $val;
+  }
 }

@@ -52,3 +52,16 @@ $text-align-values: left, right, center;
     text-align: $val;
   }
 }
+
+$letter-spacing-values: (
+  3: 3%,
+  10: 10%,
+  14: 14%,
+  16: 16%,
+);
+
+@each $key, $val in $letter-spacing-values {
+  .lspacing-#{$key} {
+    letter-spacing: $val;
+  }
+}

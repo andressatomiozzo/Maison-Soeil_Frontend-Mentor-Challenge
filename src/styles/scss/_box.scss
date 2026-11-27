@@ -10,6 +10,7 @@ $box: (
         "100": 100%,
         "1": 1rem,
         "2": 2rem,
+        "40px": 40px,
       ),
     ),
   "height": (
@@ -17,11 +18,21 @@ $box: (
     "values": (
       "100": 100%,
       "100vh": 100vh,
-      "1": 1rem,
-      "2": 2rem,
+      "1rem": 1rem,
+      "2rem": 2rem,
+      "3rem": 3rem,
+      "40px": 40px,
     ),
   ),
 
+    "min-height": (
+    "prefix": "min-h",
+    "values": (
+      "100": 100%,
+      "100vh": 100vh,
+      "250px": 250px,
+    ),
+  ),
   // ========================================== padding =====================================
   "padding": (
       "prefix": "p",
@@ -29,6 +40,7 @@ $box: (
         "0": 0,
         "05": $base-padding * 0.5,
         "1": $base-padding,
+        // 0.5rem
         "2": $base-padding * 1.5,
         "3": $base-padding * 2,
         "4": $base-padding * 2.5,
@@ -39,44 +51,52 @@ $box: (
     "prefix": "pl",
     "values": (
       "0": 0,
+      "05": $base-padding * 0.5,
       "1": $base-padding,
-      "2": $base-padding * 2,
-      "3": $base-padding * 4,
-      "4": $base-padding * 6,
-      "5": $base-padding * 8,
+      // 0.5rem
+      "2": $base-padding * 1.5,
+      "3": $base-padding * 2,
+      "4": $base-padding * 2.5,
+      "5": $base-padding * 3,
     ),
   ),
   "padding-right": (
     "prefix": "pr",
     "values": (
       "0": 0,
+      "05": $base-padding * 0.5,
       "1": $base-padding,
-      "2": $base-padding * 2,
-      "3": $base-padding * 4,
-      "4": $base-padding * 6,
-      "5": $base-padding * 8,
+      // 0.5rem
+      "2": $base-padding * 1.5,
+      "3": $base-padding * 2,
+      "4": $base-padding * 2.5,
+      "5": $base-padding * 3,
     ),
   ),
   "padding-top": (
     "prefix": "pt",
     "values": (
       "0": 0,
+      "05": $base-padding * 0.5,
       "1": $base-padding,
-      "2": $base-padding * 2,
-      "3": $base-padding * 4,
-      "4": $base-padding * 6,
-      "5": $base-padding * 8,
+      // 0.5rem
+      "2": $base-padding * 1.5,
+      "3": $base-padding * 2,
+      "4": $base-padding * 2.5,
+      "5": $base-padding * 3,
     ),
   ),
   "padding-bottom": (
     "prefix": "pb",
     "values": (
       "0": 0,
+      "05": $base-padding * 0.5,
       "1": $base-padding,
-      "2": $base-padding * 2,
-      "3": $base-padding * 4,
-      "4": $base-padding * 6,
-      "5": $base-padding * 8,
+      // 0.5rem
+      "2": $base-padding * 1.5,
+      "3": $base-padding * 2,
+      "4": $base-padding * 2.5,
+      "5": $base-padding * 3,
     ),
   ),
 

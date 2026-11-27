@@ -2,6 +2,7 @@ import React from "react";
 import Button from "../../components/ui/Button";
 import useMedia from "../../hooks/useMedia";
 import MainInformationCards from "./MainInformationCards";
+import MoreInformationCards from "./MoreInformationCards";
 
 const content = {
   status: "confirmed",
@@ -61,6 +62,7 @@ const YourStay = () => {
         </div>
       </div>
       <MainInformationCards/>
+      <MoreInformationCards/>
     </main>
   );
 };

@@ -8,6 +8,11 @@
   box-sizing: border-box;
 }
 
+*:focus{
+  outline: 2px solid $color-terracotta-600;
+
+}
+
 body {
   font-family: $font-parag;
   background-color: $color-neutral-100;
