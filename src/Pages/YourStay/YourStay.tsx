@@ -1,8 +1,8 @@
-import React from "react";
-import Button from "../../components/ui/Button";
-import useMedia from "../../hooks/useMedia";
 import MainInformationCards from "./MainInformationCards";
 import MoreInformationCards from "./MoreInformationCards";
+
+import Button from "../../components/ui/Button";
+import useMedia from "../../hooks/useMedia";
 
 const content = {
   status: "confirmed",

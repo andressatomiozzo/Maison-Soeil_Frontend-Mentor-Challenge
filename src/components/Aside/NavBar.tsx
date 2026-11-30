@@ -1,5 +1,4 @@
 import React from "react";
-import Logo from "./Logo";
 import PagesListItem from "./PagesListItem";
 
 import bedIcon from "../../assets/images/icon-bed.svg?react";

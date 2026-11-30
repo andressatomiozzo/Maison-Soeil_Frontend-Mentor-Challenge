@@ -1,5 +1,3 @@
-import React from "react";
-
 import styles from "./ClimateCard.module.css";
 
 const pageContent = {

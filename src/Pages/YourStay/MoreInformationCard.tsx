@@ -1,5 +1,4 @@
 import React from "react";
-import KeyIcon from "../../assets/images/icon-key.svg?react";
 import useMedia from "../../hooks/useMedia";
 
 type props = {

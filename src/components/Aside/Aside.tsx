@@ -1,12 +1,13 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import Logo from "./Logo";
-import useMedia from "../../hooks/useMedia";
 import NavBar from "./NavBar";
-
-import LogoIcon from "../../assets/images/logo.svg?react";
 import ClimateCard from "./ClimateCard";
 import Footer from "./Footer";
-import { Link } from "react-router-dom";
+
+import useMedia from "../../hooks/useMedia";
+
+import LogoIcon from "../../assets/images/logo.svg?react";
 
 const Aside = () => {
   const media40rem = useMedia("(max-width: 40rem)");

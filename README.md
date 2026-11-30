@@ -1,6 +1,7 @@
-# 📌 Maison SOeil
+# 📌 Maison Soeil
 
-Site de uma plataforma de hospedagem, construído para desenvolvimento de habilidades com fins educacionais - Desafio Frontend Mentor.
+Site de uma plataforma de hospedagem.
+Construído para desenvolvimento de habilidades com fins educacionais - Desafio Frontend Mentor.
 
 <br>
 
@@ -58,7 +59,7 @@ npm run gulp
 
 ## 🧠 Aprendizados
 
-* Utilizar SASS como biblioteca
+* SASS como biblioteca
 
 <br>
 
