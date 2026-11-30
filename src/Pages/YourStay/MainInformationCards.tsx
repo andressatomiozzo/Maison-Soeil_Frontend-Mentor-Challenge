@@ -93,7 +93,7 @@ const MainInformationCards = () => {
       <div className={styles.mainCard2}>
         <div className="containerFlex mb-1">
           <h2 className="column weight-400">
-            <span className="text-detail-sm column">Receipt</span>
+            <span className="text-detail-sm column">Receipt </span>
             <span className="text-highlight-xs text-color-neutral-900 pt-1">Your stay</span>
           </h2>
           <div className="text-detail-sm column align-flex-end">
@@ -130,7 +130,7 @@ const MainInformationCards = () => {
           </li>
         </ul>
         <div className="pt-2 display-g gtc-2 justify-space-between gap-3">
-          <h2 className="text-detail-md weight-400">Total paid</h2>
+          <h3 className="text-detail-md weight-400">Total paid</h3>
           <span className="text-highlight-md talign-right text-color-neutral-900">{totalPaid}</span>
           <span className="text-detail-sm">
             {content.receipt.paymentStatus} &middot; {content.receipt.paymentType[0]} &middot;

@@ -86,6 +86,7 @@ const MoreInformationCards = () => {
   return (
     <section className={`mt-3 gap-2 ${media70rem ? "column" : "containerFlex"}`}>
       <span className="bg-color-terracotta-600 text-color-terracotta-600 bg-color-blue-500 text-color-blue-500 bg-color-rose-500 text-color-rose-500 display-n"></span>
+      <h2 className="display-n">More information</h2>
       <MoreInformationCard
         icon={KeyIcon}
         description="Arrival"
@@ -131,7 +132,7 @@ const MoreInformationCards = () => {
         subtitle={content.moreInfo.breakfast.place}
         color="color-rose-500"
       >
-        {content.moreInfo.breakfast.description}
+        <p>{content.moreInfo.breakfast.description}</p>
       </MoreInformationCard>
     </section>
   );

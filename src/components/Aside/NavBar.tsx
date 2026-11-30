@@ -19,7 +19,7 @@ const NavBar = () => {
   const [activePage, setActivePage] = React.useState<number>(0);
 
   return (
-    <nav className="flex-1" aria-label="Page Navigation">
+    <nav className="flex-1" aria-label="Pages Navigation">
       <ul className="pt-2">
         {pagesList.map((item, i) => (
           <PagesListItem

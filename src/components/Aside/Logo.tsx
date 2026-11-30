@@ -16,8 +16,8 @@ const Logo = ({ setMenuBtn, menuBtn, className }: ILogo) => {
   const media40rem = useMedia("(max-width: 40rem)");
   return (
     <div className={className}>
-      <Link to="/" aria-label="Ir para a página inicial">
-        <LogoIcon aria-label="Logo" />
+      <Link to="/" aria-label="Go to initial page">
+        <LogoIcon />
       </Link>
 
       <button className="w-2 h-2 p-05 cursor border br-xs bg-color-neutral-100">

@@ -6,7 +6,7 @@ type ButtonProps = ComponentPropsWithRef<"button"> & {
 
 const Button = ({ children, className, ...props }: ButtonProps) => {
   return (
-    <button className={`p-1 pr-2 pl-2 br-xl ff-font-parag ${className}`} {...props}>
+    <button type="button" className={`p-1 pr-2 pl-2 br-xl ff-font-parag ${className}`} {...props}>
       {children}
     </button>
   );
