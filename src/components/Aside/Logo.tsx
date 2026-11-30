@@ -16,7 +16,7 @@ const Logo = ({ setMenuBtn, menuBtn, className }: ILogo) => {
   const media40rem = useMedia("(max-width: 40rem)");
   return (
     <div className={className}>
-      <Link to="/">
+      <Link to="/" aria-label="Ir para a página inicial">
         <LogoIcon aria-label="Logo" />
       </Link>
 
@@ -25,7 +25,7 @@ const Logo = ({ setMenuBtn, menuBtn, className }: ILogo) => {
           (menuBtn ? (
             <CloseIcon aria-label="Close menu" onClick={() => setMenuBtn(false)} />
           ) : (
-            <MenuIcon aria-label="Open menu" onClick={() => setMenuBtn(true)}/>
+            <MenuIcon aria-label="Open menu" onClick={() => setMenuBtn(true)} />
           ))}
       </button>
     </div>

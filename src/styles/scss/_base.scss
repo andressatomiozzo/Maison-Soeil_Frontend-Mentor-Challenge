@@ -8,9 +8,9 @@
   box-sizing: border-box;
 }
 
-*:focus{
+*:focus-visible {
   outline: 2px solid $color-terracotta-600;
-
+  outline-offset: 2px;
 }
 
 body {

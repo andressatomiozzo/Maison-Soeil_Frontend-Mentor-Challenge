@@ -6,8 +6,9 @@
   box-sizing: border-box;
 }
 
-*:focus {
+*:focus-visible {
   outline: 2px solid #b6421b;
+  outline-offset: 2px;
 }
 
 body {

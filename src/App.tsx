@@ -16,13 +16,13 @@ const App = () => {
   return (
     <BrowserRouter>
       <Aside />
-        <Routes>
-          <Route path="/" element={<YourStay />} />
-          <Route path="thehouse" element={<TheHouse />} />
-          <Route path="aroundtown" element={<AroundTown />} />
-          <Route path="breakfast" element={<Breakfast />} />
-          <Route path="messages" element={<Messages />} />
-        </Routes>
+      <Routes>
+        <Route path="/" element={<YourStay />} />
+        <Route path="thehouse" element={<TheHouse />} />
+        <Route path="aroundtown" element={<AroundTown />} />
+        <Route path="breakfast" element={<Breakfast />} />
+        <Route path="messages" element={<Messages />} />
+      </Routes>
     </BrowserRouter>
   );
 };

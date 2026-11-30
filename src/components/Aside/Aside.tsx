@@ -6,6 +6,7 @@ import NavBar from "./NavBar";
 import LogoIcon from "../../assets/images/logo.svg?react";
 import ClimateCard from "./ClimateCard";
 import Footer from "./Footer";
+import { Link } from "react-router-dom";
 
 const Aside = () => {
   const media40rem = useMedia("(max-width: 40rem)");
@@ -29,9 +30,9 @@ const Aside = () => {
       {!media40rem && (
         <>
           <span className="display-i-b w-100 border-b pb-1">
-            <a href="#">
-              <LogoIcon />
-            </a>
+            <Link to="/" aria-label="Ir para a página inicial">
+              <LogoIcon aria-label="Logo"/>
+            </Link>
           </span>
           <NavBar />
           <ClimateCard />

@@ -1,7 +1,5 @@
 import React from "react";
 
-import styles from "./MoreInformationCards.module.scss";
-
 import KeyIcon from "../../assets/images/icon-key.svg?react";
 import WifiIcon from "../../assets/images/icon-wifi.svg?react";
 import BreakfastIcon from "../../assets/images/icon-breakfast.svg?react";
