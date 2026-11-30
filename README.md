@@ -31,7 +31,7 @@ Construído para desenvolvimento de habilidades com fins educacionais - Desafio 
 
 ## 👤 Como interagir com o projeto
 
-Acesse o [Link](https://dogs-wine.vercel.app/)
+Acesse o [Link](https://maison-soeil-frontend-mentor-challe.vercel.app/)
 
 <br>
 
